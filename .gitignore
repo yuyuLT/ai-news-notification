@@ -1,0 +1,29 @@
+*.js
+!jest.config.js
+*.d.ts
+node_modules
+
+# CDK asset staging directory
+.cdk.staging
+cdk.out
+cdk.context.json
+
+# 環境変数ファイル
+.env
+.env.local
+.env.*.local
+
+# ログファイル
+*.log
+
+# ビルド成果物
+dist/
+build/
+coverage/
+
+# OSやエディタ固有のファイル
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
